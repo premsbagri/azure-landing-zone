@@ -3,6 +3,11 @@ rgs = {
     name     = "rgforvm"
     location = "westus"
   }
+
+rg2 = {
+  name = "rg2"
+  location = "centralindia"
+}
 }
 
 vnets = {
